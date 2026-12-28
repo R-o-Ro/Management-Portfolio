@@ -18,8 +18,6 @@ An end-to-end HR analytics project analysing employee attrition, workforce trend
 - Interactive Power BI dashboard
 - Data-driven HR recommendations
 
-[View Workforce Analytics Project](./Workforce-Analytics/README.md)
-
 ## Upcoming Projects
 
 ### 2. Business Operations & Strategic Performance Analysis

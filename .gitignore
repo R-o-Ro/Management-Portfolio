@@ -1,4 +1,4 @@
-# Python virtual environment
+﻿# Python virtual environments
 .venv/
 venv/
 
@@ -16,5 +16,5 @@ Thumbs.db
 # VS Code local settings
 .vscode/
 
-# Exclude datasets and local database
-data/
+# Exclude original raw datasets
+**/data/raw/
